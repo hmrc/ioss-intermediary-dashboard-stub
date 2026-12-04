@@ -68,7 +68,7 @@ class VatInfoController @Inject()(cc: ControllerComponents) extends BackendContr
       case "900000001" => NotFound
       case "800000001" => InternalServerError
       case "700000001" => Ok(Json.toJson(successfulSparseResponse))
-      case "700000002" => Ok(Json.toJson(successfulFullIndividualResponse))
+      case "700000002" | "444666666" => Ok(Json.toJson(successfulFullIndividualResponse))
       case _ => Ok(Json.toJson(successfulFullResponse))
     }
   }
